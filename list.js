@@ -4,7 +4,7 @@
             2026
 */
 
-const INSTANTLIST_LAST_UPDATE = '202612231904';
+const INSTANTLIST_LAST_UPDATE = '202612241859';
 
 function formatLastUpdateDate(dateString) {
     if (!dateString || dateString.length !== 12) {
